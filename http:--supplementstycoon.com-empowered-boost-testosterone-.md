@@ -1,0 +1,3 @@
+Or I will go out for a walk or will exercise. What you may do Start moving as soon as you feel like you're missing a few motivation. Run, move for a walk, do a  [Empowered Boost Testosterone](http://supplementstycoon.com/empowered-boost-testosterone/) little cleansing, exercise, just about anything is going. Be aware of your frame language, enlarge your body and do not make you small. 
+
+[http://supplementstycoon.com/empowered-boost-testosterone/](http://supplementstycoon.com/empowered-boost-testosterone/)
